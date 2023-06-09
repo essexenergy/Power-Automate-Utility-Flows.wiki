@@ -7,14 +7,14 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 # Tree
 
-### **🛠️ Copy file as a PDF**
+## **🛠️ Copy file as a PDF**
 <pre>
 └── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
 </pre>
 
 ---
 
-**🛠️ Ensure Valid Excel Table**
+##  **🛠️ Ensure Valid Excel Table**
 <pre>
 ├── 🔌 🛠️ Excel: PowerAutomate Admin Utility
 ├── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
@@ -25,7 +25,7 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 ---
 
-**🛠️ Format Date**
+## **🛠️ Format Date**
 <pre>
 ├── 🔌 🛠️ RegEx Matching (Independent Publisher)
 └── 🛠️ Remove all Special Characters from String
@@ -33,7 +33,7 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 ---
 
-**🛠️ Get Excel Table Columns**
+## **🛠️ Get Excel Table Columns**
 <pre>
 ├── 🔌 🛠️ Excel: PowerAutomate Admin Utility
 ├── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
@@ -43,14 +43,14 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 ---
 
-**🛠️ Get Prop Names**
+## **🛠️ Get Prop Names**
 <pre>
 └── 🔌 🛠️ Excel Script Connection
 </pre>
 
 ---
 
-**🛠️ Isolate Dollar Amount**
+## **🛠️ Isolate Dollar Amount**
 <pre>
 ├── 🛠️ Remove all Letters from String
 └── 🛠️ Remove all Special Characters from String
@@ -58,25 +58,26 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 ---
 
-**🛠️ Remove all Letters from String**
+## **🛠️ Remove all Letters from String**
 
 ---
 
-**🛠️ Remove all Special Characters from String**
+## **🛠️ Remove all Special Characters from String**
 
 ---
 
-**🛠️ Remove all Whitespace from String**
+## **🛠️ Remove all Whitespace from String**
 
 ---
 
-**🛠️ Save Email as PDF**<pre>
+**🛠️ Save Email as PDF**
+<pre>
 └── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
 </pre>
 
 ---
 
-**🛠️ Validate Cheque Number**
+## **🛠️ Validate Cheque Number**
 <pre>
 ├── 🛠️ Remove all Letters from String
 └── 🛠️ Remove all Special Characters from String
