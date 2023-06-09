@@ -64,3 +64,11 @@ Each Utility flow is prefixed by 🛠️ and all Connection References are prefi
 # Ⅻ. Define Connection References for Each Solution
 
 While the **🛠️ Utilities** solution includes connection references for Excel and OneDrive, I would advise against using them in other flows solutions. These connection references encapsulate the utility flows to a single connection location; you could also change the location of utility operations by changing these few connection references. Suppose you use these connections in other solutions and want to change them in one solution. In that case, it is time-consuming as you need to create another connection for that solution and replace each instance. Creating dedicated connections for solutions allows you to avoid this mishap. I also caution against using a different connection reference for each flow; fewer connections will enable you to manage them more easily. Moreover, most operations done in a solution take place in a single connection environment. In essence, create different connection references for each flow, but do not create more connection references than needed in a solution. 
+
+# ⅫⅠ. Include a Definition on Each Flow
+
+At the start of each flow, I include a Compose action named **📢 DEFINITION** that explains the flow:
+- Purpose
+- Inputs
+- Outputs
+- Dependancies
