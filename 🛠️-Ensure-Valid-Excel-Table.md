@@ -1,4 +1,4 @@
-# 🛠️ Ensure Valid Excel Table
+
 
 Checks a data URI for an Excel table containing the given columns exists. If the table does not exist, then one is created. No columns are dropped when changing a table, only added if the columns listed do not exist. 
 
