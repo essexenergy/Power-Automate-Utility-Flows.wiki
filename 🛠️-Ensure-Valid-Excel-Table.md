@@ -86,6 +86,6 @@ data:application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;base64,UE
 
 ## Conception
 
-[Visio Flowchart](Visio Flowcharts/Ensure Valid Excel Table.vsdx)
+[Visio Flowchart](https://github.com/ArianaAvdoulosEPL/Utility-Flows/blob/a682aa031fccd0f63dbe41b453d6fdf33d3c5ab4/Visio%20Flowcharts/Ensure%20Valid%20Excel%20Table.vsdx)
 
 ![Flowchart Image](./README_pics/Visio_Images/Concept_Ensure_Valid_Excel_Table.jpg)
