@@ -1,0 +1,83 @@
+This section defines the dependencies of each flow. The flow is bolded, and its dependencies are listed in the box below. When adding a utility flow to another solution, you must also import all its dependencies. For instance, if you wish to use **🛠️ Ensure Valid Excel Table** in another solution you must also add to the solution:
+- 🔌 🛠️ Excel: PowerAutomate Admin Utility
+- 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
+- 🛠️ Get Excel Table Columns
+- 🛠️ Get Prop Names
+- 🔌 🛠️ Excel Script Connection
+
+# Tree
+
+### **🛠️ Copy file as a PDF**
+<pre>
+└── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
+</pre>
+
+---
+
+**🛠️ Ensure Valid Excel Table**
+<pre>
+├── 🔌 🛠️ Excel: PowerAutomate Admin Utility
+├── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
+└── 🛠️ Get Excel Table Columns
+    └── 🛠️ Get Prop Names
+        └── 🔌 🛠️ Excel Script Connection
+</pre>
+
+---
+
+**🛠️ Format Date**
+<pre>
+├── 🔌 🛠️ RegEx Matching (Independent Publisher)
+└── 🛠️ Remove all Special Characters from String
+</pre>
+
+---
+
+**🛠️ Get Excel Table Columns**
+<pre>
+├── 🔌 🛠️ Excel: PowerAutomate Admin Utility
+├── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
+└── 🛠️ Get Prop Names
+    └── 🔌 🛠️ Excel Script Connection
+</pre>
+
+---
+
+**🛠️ Get Prop Names**
+<pre>
+└── 🔌 🛠️ Excel Script Connection
+</pre>
+
+---
+
+**🛠️ Isolate Dollar Amount**
+<pre>
+├── 🛠️ Remove all Letters from String
+└── 🛠️ Remove all Special Characters from String
+</pre>
+
+---
+
+**🛠️ Remove all Letters from String**
+
+---
+
+**🛠️ Remove all Special Characters from String**
+
+---
+
+**🛠️ Remove all Whitespace from String**
+
+---
+
+**🛠️ Save Email as PDF**<pre>
+└── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
+</pre>
+
+---
+
+**🛠️ Validate Cheque Number**
+<pre>
+├── 🛠️ Remove all Letters from String
+└── 🛠️ Remove all Special Characters from String
+</pre>
