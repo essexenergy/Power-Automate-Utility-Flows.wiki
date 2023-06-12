@@ -1,1 +1,1 @@
-[Power Automate documentation - Power Automate | Microsoft Learn](https://learn.microsoft.com/en-us/power-automate/)](https://learn.microsoft.com/en-us/power-automate/)
+[Power Automate documentation - Power Automate | Microsoft Learn](https://learn.microsoft.com/en-us/power-automate/)
