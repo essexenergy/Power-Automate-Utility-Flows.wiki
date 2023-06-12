@@ -5,9 +5,9 @@
 - Connection References
      - [🔌 🛠️  Excel: PowerAutomate Admin Utility](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F--excel-powerautomate-admin-utility)
      - [🔌 🛠️  OneDrive: PowerAutomate Admin Utility](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F--onedrive-powerautomate-admin-utility)
-     - [🔌 🛠️ Excel Script Connection](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F--excel-script-connection)
-     - [🔌 🛠️ Microsoft Dataverse Connection](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F--microsoft-dataverse-connection)
-     - [🔌 🛠️ RegEx Matching (Independent Publisher)](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F--regex-matching-Independent-Publisher)
+     - [🔌 🛠️ Excel Script Connection](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F-excel-script-connection)
+     - [🔌 🛠️ Microsoft Dataverse Connection](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F-microsoft-dataverse-connection)
+     - [🔌 🛠️ RegEx Matching (Independent Publisher)](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F-regex-matching-independent-publisher)
 - Flows
      - 🛠️ Copy file as a PDF
      - 🛠️ Ensure Valid Excel Table
