@@ -18,14 +18,14 @@ Removes white string characters from a string. Removes:
 
 ## Sample
 ### Sample Inputs
-*String*
+**String**
 `Hello World`
 
 **Replace Char**
 *Unset*
 
 ### Sample Outputs
-*String*
+**String**
 `HelloWorld`
 
 ## Dependencies
