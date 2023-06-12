@@ -1,9 +1,9 @@
 - [Overview](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki)
 - [Conventions](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Conventions)
-- Getting Started
-- Dependency Tree
+- [Getting Started](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Getting-Started)
+- [Dependency Tree](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Dependency Tree)
 - Connection References
-     - 🔌 🛠️  Excel: PowerAutomate Admin Utility
+     - [🔌 🛠️  Excel: PowerAutomate Admin Utility](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References)
      - 🔌 🛠️  OneDrive: PowerAutomate Admin Utility
      - 🔌 🛠️ Excel Script Connection
      - 🔌 🛠️ Microsoft Dataverse Connection
