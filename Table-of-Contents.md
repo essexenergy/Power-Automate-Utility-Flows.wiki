@@ -1,4 +1,3 @@
-# Table of Contents
 - Overview
 - Conventions
 - Getting Started
