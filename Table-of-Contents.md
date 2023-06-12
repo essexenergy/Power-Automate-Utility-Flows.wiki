@@ -1,1 +1,22 @@
-f
+# Table of Contents
+- Overview
+- Conventions
+- Getting Started
+- Dependency Tree
+- Connection References
+     - 🔌 🛠️  Excel: PowerAutomate Admin Utility
+     - 🔌 🛠️  OneDrive: PowerAutomate Admin Utility
+     - 🔌 🛠️ Excel Script Connection
+     - 🔌 🛠️ Microsoft Dataverse Connection
+     - 🔌 🛠️ RegEx Matching (Independent Publisher)
+- Flows
+     - 🛠️ Copy file as a PDF
+     - 🛠️ Ensure Valid Excel Table
+     - 🛠️ Format Date
+     - 🛠️ Get Excel Table Columns
+     - 🛠️ Get Prop Names
+     - 🛠️ Isolate Dollar Amount
+     - 🛠️ Remove all Letters from String
+     - 🛠️ Remove all Special Characters from String
+     - 🛠️ Save Email as PDF
+     - 🛠️ Validate Cheque Number
