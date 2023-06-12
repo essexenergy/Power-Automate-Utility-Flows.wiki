@@ -11,3 +11,11 @@ These flows can only be used independently or as child flows of other flows in t
 1. Go to the flow details page
 2. Under **Run only users** click **Edit**
 3. The flow connections will be listed with a dropdown to change the connector. Ensure that no connectors are set to **provide run-only users**
+
+## Common Import Problem
+Even with all the steps above completed, sometimes Power Automate provides an error because it cannot identify the library used. To fix this issue, you must go into the flows and manually select a library for each Excel and OneDrive action. The following flows use OneDrive or Excel actions:
+- 🛠️ Copy file as a PDF
+- 🛠️ Ensure Valid Excel Table
+- 🛠️ Get Excel Table Columns
+- 🛠️ Get Prop Names
+- 🛠️ Save Email as PDF
