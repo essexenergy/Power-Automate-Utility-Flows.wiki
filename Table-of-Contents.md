@@ -1,5 +1,5 @@
-- Overview
-- Conventions
+- [Overview](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki)
+- [Conventions](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Conventions)
 - Getting Started
 - Dependency Tree
 - Connection References
