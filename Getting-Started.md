@@ -12,6 +12,8 @@ These flows can only be used independently or as child flows of other flows in t
 2. Under **Run only users** click **Edit**
 3. The flow connections will be listed with a dropdown to change the connector. Ensure that no connectors are set to **provide run-only users**
 
+When using a utility flow as a child flow in a new solution, adding that flow to the new solution is good practice. When adding a utility flow to a new solution, you must add *ALL* of its dependencies. See the Dependency Tree page to determine a flow's dependencies.
+
 ## Common Import Problem
 Even with all the steps above completed, sometimes Power Automate provides an error because it cannot identify the library used. To fix this issue, you must go into the flows and manually select a library for each Excel and OneDrive action. The following flows use OneDrive or Excel actions:
 - 🛠️ Copy file as a PDF
