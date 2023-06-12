@@ -23,6 +23,19 @@ Manipulates a date string into a new format.
 🔌 🛠️ RegEx Matching (Independent Publisher)
 
 ## Sample 
+### Sample Inputs
+**Format**
+`ddMMyyyy`
+
+**Extracted Date**
+` JUL 18, 2021`
+
+### Sample Outputs
+**Date**
+`18072021`
+
+**Status Code**
+`0`
 
 ## Conception
 [Flowchart](./Visio%20Flowcharts/Validate%20Date.vsdx)
