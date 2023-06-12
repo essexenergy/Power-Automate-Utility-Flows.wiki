@@ -1,1 +1,13 @@
-To Do
+## Initial Setup
+1. Download the solution ZIP file: [Utilities_1_0_0_1.zip](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/blob/main/Utilities_1_0_0_1.zip)
+2. Download the Excel scripts. 
+3. Import the solution into your Power Automate environment. For help importing solutions, see: [Import a solution](https://learn.microsoft.com/en-us/power-automate/import-flow-solution)
+4. Set connection references. 
+- The **🔌 🛠️  Excel: PowerAutomate Admin Utility** and **🔌 🛠️  OneDrive: PowerAutomate Admin Utility** *MUST* be connected to the same account. 
+- The **🔌 🛠️ Excel Script Connection** should be saved to an account that can access the Excel scripts. 
+
+## Using Flows
+These flows can only be used independently or as child flows of other flows in the Dataverse. See [Call Child Flows](https://learn.microsoft.com/en-us/power-automate/create-child-flows) to learn about Child Flows. If the flow doesn't run as a child flow, then check that the flow is **NOT** set to **provide run-only users**. To do this:
+1. Go to the flow details page
+2. Under **Run only users** click **Edit**
+3. The flow connections will be listed with a dropdown to change the connector. Ensure that no connectors are set to **provide run-only users**
