@@ -7,7 +7,12 @@ This solution includes flows that require a premium PowerAutomate account:
 - 🛠️ Format Date
 - 🛠️ Save Email as PDF
 
-Moreover, all the Excel and OneDrive actions require a business account, so if you use a personal account, you cannot use any flows with a OneDrive or Excel connection (without modifying them and replacing the business actions with general ones). 
+Moreover, all the Excel and OneDrive actions require a business account, so if you use a personal account, you cannot use any flows with a OneDrive or Excel connection (without modifying them and replacing the business actions with general ones). The following flows use OneDrive or Excel actions:
+- 🛠️ Copy file as a PDF
+- 🛠️ Ensure Valid Excel Table
+- 🛠️ Get Excel Table Columns
+- 🛠️ Get Prop Names
+- 🛠️ Save Email as PDF
 
 ## Editing the Flows
 If you use this solution, please note that editing the flows anywhere will cause it to be updated in ALL instances in the Environment. If you want to make minor changes in a flow without modifying its use throughout the environment, you can edit it and click **Save As** to create a new copy. You can edit the new copy instead of modifying the original. Of course, you can edit the original flow directly but use caution and take note of all of its uses to not destroy any existing functionality. 
