@@ -1,5 +1,7 @@
 **The connections for OneDrive and Excel *MUST* use the same Microsoft account.**
 
+These are the connections used in this solution. The latter three connections can be used across different solutions as they are general connectors. It may be wise not to use the first two connectors across different solutions as they preform specific and more intensive file operations in this solution. 
+
 ## 🔌 🛠️  Excel: PowerAutomate Admin Utility
 Used to access Excel tables and rows from Excel files in the connected Mircosoft account's OneDrive. 
 
