@@ -1,5 +1,6 @@
 ### External Resources 
 [Power Automate documentation - Power Automate | Microsoft Learn](https://learn.microsoft.com/en-us/power-automate/)
+
 [OneDrive for Business Actions](https://learn.microsoft.com/en-us/connectors/onedriveforbusiness/)
 
 [Excel Online (Business) Actions](https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/)
