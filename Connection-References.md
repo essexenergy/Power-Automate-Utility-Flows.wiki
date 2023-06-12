@@ -1,0 +1,16 @@
+**The connections for OneDrive and Excel *MUST* use the same Microsoft account.**
+
+## 🔌 🛠️  Excel: PowerAutomate Admin Utility
+Used to access Excel tables and rows from Excel files in the connected Mircosoft account's OneDrive. 
+
+## 🔌 🛠️  OneDrive: PowerAutomate Admin Utility
+Used to access files and folders in the connected Microsoft OneDrive account.
+
+## 🔌 🛠️ Excel Script Connection
+Used to access Excel scripts. This connection is separate from *Excel: PowerAutomate Admin Utility* as the scripts may be in a separate Microsoft account.
+
+## 🔌 🛠️ Microsoft Dataverse Connection
+General connection to Dataverse. Unlike with file/account-based connectors, everyone working on a project should be able to access all necessary items in the Dataverse, so we use this connection across all solutions. 
+
+## 🔌 🛠️ RegEx Matching (Independent Publisher)
+Power Automate does not natively support RegEx. As such, we use independent connectors to perform regular expression operations. This connector can be used across all solutions. 
