@@ -9,13 +9,14 @@
      - [🔌 🛠️ Microsoft Dataverse Connection](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F-microsoft-dataverse-connection)
      - [🔌 🛠️ RegEx Matching (Independent Publisher)](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F-regex-matching-independent-publisher)
 - Flows
-     - 🛠️ Copy file as a PDF
-     - 🛠️ Ensure Valid Excel Table
-     - 🛠️ Format Date
-     - 🛠️ Get Excel Table Columns
-     - 🛠️ Get Prop Names
-     - 🛠️ Isolate Dollar Amount
-     - 🛠️ Remove all Letters from String
-     - 🛠️ Remove all Special Characters from String
-     - 🛠️ Save Email as PDF
-     - 🛠️ Validate Cheque Number
+     - [🛠️ Copy file as a PDF](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Copy-file-as-a-PDF)
+     - [🛠️ Ensure Valid Excel Table](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Ensure-Valid-Excel-Table)
+     - [🛠️ Format Date](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Format-Date)
+     - [🛠️ Get Excel Table Columns](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Get-Excel-Table-Columns)
+     - [🛠️ Get Prop Names](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Get-Prop-Names)
+     - [🛠️ Isolate Dollar Amount](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Isolate-Dollar-Amount)
+     - [🛠️ Remove all Letters from String](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Remove-all-Letters-from-String)
+     - [🛠️ Remove all Special Characters from String](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Remove-all-Special-Characters-from-String)
+     - [🛠️ Remove all Whitespace from String](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Remove-all-Whitespace-from-String)
+     - [🛠️ Save Email as PDF](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Save-Email-as-PDF)
+     - [🛠️ Validate Cheque Number](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Validate-Cheque-Number)
