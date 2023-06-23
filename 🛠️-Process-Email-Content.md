@@ -26,7 +26,7 @@ Note: The email object returned by “When a new email arrives.” contains thes
 
 ## Outputs
 
-**Contents *(data URI)* :**  Each entry represents a cash receipt PDF file. PDF files will be either attachments from the email or the email body in PDF form if no attachments are available. 
+**Contents *(data URI)* :**  Each entry represents a PDF file. PDF files will be either attachments from the email or the email body in PDF form if no attachments are available. 
 
 **Status Code *(Integer)* :** Indicates the state of the flow on termination.
 
