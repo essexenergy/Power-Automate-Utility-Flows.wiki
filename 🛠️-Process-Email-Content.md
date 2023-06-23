@@ -1,9 +1,5 @@
-# 🛠️  Process Email Content
-[📑 Back to Table of Contents](../TableOfContents.md) | [🏠 Home](../Home.md) | [🔁 Flows](../Flows.md)
 
-## Purpose
-
-This operation attempts to parse cash receipts from an email and returns the cash receipts as PDF files. The AI Builder can only process PDF files, so we must ensure all documents are in this format. The cash receipts in the email are formatted in a data URI and returned in an array. 
+This operation attempts to parse attachments from an email and returns them as PDF files. If no attachments exist then the email is converted to a PDF. The AI Builder can only process PDF files, so we must ensure all documents are in this format. The items in the email are formatted in a pdf data URI and returned in an array. 
 
 
 ## Inputs
@@ -44,17 +40,12 @@ Note: The email object returned by “When a new email arrives.” contains thes
 
 **Child Flows**
 
-[🛠️ Save Email as PDF](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Save-Email-as-PDF)*
+🛠️ Save Email as PDF
 
-[🛠️ Get Prop Names](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Get-Prop-Names)*
+🛠️ Get Prop Names
 
-[🛠️ Copy file as a PDF](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Copy-file-as-a-PDF)*
+🛠️ Copy file as a PDF
 
-**This flow is part of another solution and has been imported as a utility*
-
-**Connection Reference**
-
-[🇦🇷 🔌 OneDrive AR Connection](../ConnectionRefrences.md#🇦🇷-🔌-onedrive-ar-connection)
 
 ## Sample
 ### Inputs
