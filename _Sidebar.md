@@ -20,3 +20,4 @@
      - [🛠️ Remove all Whitespace from String](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Remove-all-Whitespace-from-String)
      - [🛠️ Save Email as PDF](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Save-Email-as-PDF)
      - [🛠️ Validate Cheque Number](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Validate-Cheque-Number)
+     - [🛠️ Validate Cheque Number](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/%F0%9F%9B%A0%EF%B8%8F-Process-Email-Content)
