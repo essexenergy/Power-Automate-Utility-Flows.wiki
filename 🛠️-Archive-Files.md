@@ -30,8 +30,9 @@ This flow saves an array of files to a zip file. We can only pass up to 2097151 
 
 **These items have been added from [💻 Desktop Flows](https://github.com/ArianaAvdoulosEPL/Power-Automate-Desktop-Flows)*
 
-### Sample
+## Sample
 
+### Inputs
 
 ```json
 [
@@ -43,4 +44,12 @@ This flow saves an array of files to a zip file. We can only pass up to 2097151 
 
 ```
 
+### Outputs
+
+**Status Code** `0`
+
+**ZIP Files**
+
+```json
+```
 
