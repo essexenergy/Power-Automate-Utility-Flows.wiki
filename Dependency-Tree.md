@@ -9,8 +9,12 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 ## 🛠️ Process Email Content
 <pre>
-└── 🛠️ Get Prop Names
-    └── 🔌 🛠️ Excel Script Connection
+├── 🛠️ Copy file as a PDF
+│   └── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
+├── 🛠️ Get Prop Names
+│   └── 🔌 🛠️ Excel Script Connection
+└── 🛠️ Save Email as PDF
+    └── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
 </pre>
 
 ## **🛠️ Copy file as a PDF**
