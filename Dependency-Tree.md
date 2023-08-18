@@ -7,6 +7,12 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 # Tree
 
+## 🛠️ Determine Currency ID
+<pre>
+🛠️ Remove all Special Characters from String
+🛠️ Remove all Whitespace from String
+</pre>
+
 ## 🛠️ Create CSV
 <pre>
 ├── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
