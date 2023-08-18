@@ -16,9 +16,10 @@ These flows can only be used independently or as child flows of other flows in t
 When using a utility flow as a child flow in a new solution, adding that flow to the new solution is good practice. When adding a utility flow to a new solution, you must add *ALL* of its dependencies. See the [Dependency Tree](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Dependency-Tree) page to determine a flow's dependencies.
 
 ## Common Import Problem
-Even with all the steps above completed, sometimes Power Automate provides an error because it cannot identify the library used. To fix this issue, you must go into the flows and manually select a library for each Excel and OneDrive action. The following flows use OneDrive or Excel actions:
+Even with all the steps above completed, sometimes Power Automate provides an error because it cannot set the library value in some Excel and OneDrive actions. To fix this issue, you must go into the flows and manually select a library for each Excel and OneDrive action. The following flows use OneDrive or Excel actions:
 - 🛠️ Copy file as a PDF
 - 🛠️ Ensure Valid Excel Table
 - 🛠️ Get Excel Table Columns
 - 🛠️ Get Prop Names
 - 🛠️ Save Email as PDF
+- 🛠️ Create CSV
