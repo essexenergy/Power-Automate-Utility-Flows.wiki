@@ -7,6 +7,7 @@
      - [🔌 🛠️  OneDrive: PowerAutomate Admin Utility](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F--onedrive-powerautomate-admin-utility)
      - [🔌 🛠️ Excel Script Connection](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F-excel-script-connection)
      - [🔌 🛠️ RegEx Matching (Independent Publisher)](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki/Connection-References#-%EF%B8%8F-regex-matching-independent-publisher)
+     - [🔌 🛠️ Desktop Connection](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki#ToDo)
 - Flows
      - [🛠️ 🌳 ENVIRONMENT](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki#ToDo)
      - [🛠️ Binary Search](https://github.com/ArianaAvdoulosEPL/Power-Automate-Utility-Flows/wiki#ToDo)
