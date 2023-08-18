@@ -6,6 +6,7 @@ The purpose of this solution is to provide general [Power Automate](https://powe
 This solution includes flows that require a premium PowerAutomate account:
 - 🛠️ Format Date
 - 🛠️ Save Email as PDF
+- 🛠️ Archive Files
 
 Moreover, all the Excel and OneDrive actions require a business account, so if you use a personal account, you cannot use any flows with a OneDrive or Excel connection (without modifying them and replacing the business actions with general ones). The following flows use OneDrive or Excel actions:
 - 🛠️ Copy file as a PDF
