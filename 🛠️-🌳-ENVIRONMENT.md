@@ -13,6 +13,13 @@ Sets parameters that will be used across utility flows.
 
 ## Sample
 
+### Outputs
+**Rocket PDF API Key** `fusefvweytf1627263-234423fgfgrg`
+
+**Temp Folder** `/Temp`
+
+**Purge Temp Folder Files After Days** `1`
+
 ## Dependencies
 **No dependencies.**
 
