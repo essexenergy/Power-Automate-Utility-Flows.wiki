@@ -81,6 +81,10 @@ No dependencies
 No dependencies
 </pre>
 
+## 🛠️ Binary Search
+<pre>
+No dependencies
+</pre>
 
 ## **🛠️ Remove all Whitespace from String**
 <pre>
