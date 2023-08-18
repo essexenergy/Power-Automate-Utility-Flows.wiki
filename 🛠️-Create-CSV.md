@@ -24,12 +24,71 @@ The default value is used if the data object does not contain a property with th
 
 ## Sample
 ### Sample Inputs
+**Data**
+```json
+ [
+    {
+      "name": "Molecule Man",
+      "age": 29,
+      "secretIdentity": "Dan Jukes",
+      "powers": ["Radiation resistance", "Turning tiny", "Radiation blast"]
+    },
+    {
+      "name": "Madame Uppercut",
+      "age": 39,
+      "secretIdentity": "Jane Wilson",
+      "powers": [
+        "Million tonne punch",
+        "Damage resistance",
+        "Superhuman reflexes"
+      ]
+    },
+    {
+      "name": "Eternal Flame",
+      "age": 1000000,
+      "secretIdentity": "Unknown",
+      "powers": [
+        "Immortality",
+        "Heat Immunity",
+        "Inferno",
+        "Teleportation",
+        "Interdimensional travel"
+      ]
+    }
+  ]
+```
 
+**Columns**
+```json
+[
+  {
+    "columnName": "name",
+    "defaultValue": "Unknown"
+  },
+  {
+    "columnName": "genre",
+    "defaultValue": "Super Hero"
+  },
+  {
+    "columnName": "secretIdentity",
+    "defaultValue": "Unknown"
+  }
+]
+```
 ### Sample Outputs
+**Status Code** `0`
+**File** 
+```
+data:text/plain;charset=utf-8;base64,bmFtZSxnZW5yZSxzZWNyZXRJZGVudGl0eQ0KTW9sZWN1bGUgTWFuLFN1cGVyIEhlcm8sRGFuIEp1a2VzDQpNYWRhbWUgVXBwZXJjdXQsU3VwZXIgSGVybyxKYW5lIFdpbHNvbg0KRXRlcm5hbCBGbGFtZSxTdXBlciBIZXJvLFVua25vd24NCg==
+```
 
 ## Dependencies
 
-**No dependencies.**
+**🔌 🛠️ OneDrive: PowerAutomate Admin Utility**
+
+**🛠️ 🌳 ENVIRONMENT**
+
+**🛠️ Get Prop Names**
 
 ## Conception
 
