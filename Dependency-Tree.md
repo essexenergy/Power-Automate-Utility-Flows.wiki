@@ -4,6 +4,7 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 - 🛠️ Get Excel Table Columns
 - 🛠️ Get Prop Names
 - 🔌 🛠️ Excel Script Connection
+- 🛠️ 🌳 ENVIRONMENT
 
 # Tree
 
@@ -48,10 +49,12 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 ##  **🛠️ Ensure Valid Excel Table**
 <pre>
+├── 🛠️ 🌳 ENVIRONMENT
 ├── 🔌 🛠️ Excel: PowerAutomate Admin Utility
 ├── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
 └── 🛠️ Get Excel Table Columns
     └── 🛠️ Get Prop Names
+        ├── 🛠️ 🌳 ENVIRONMENT
         └── 🔌 🛠️ Excel Script Connection
 </pre>
 
