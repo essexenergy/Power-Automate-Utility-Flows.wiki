@@ -7,6 +7,13 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 # Tree
 
+## 🛠️ Archive Files
+<pre>
+├── 🔌 🛠️ Desktop Connection
+└── 💻 ZIP Folder*
+</pre>
+**From [💻 Desktop Flows](https://github.com/essexenergy/Power-Automate-Desktop-Flows)*
+
 ## 🛠️ Process Email Content
 <pre>
 ├── 🛠️ Copy file as a PDF
