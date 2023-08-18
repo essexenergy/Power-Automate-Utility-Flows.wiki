@@ -64,18 +64,24 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 
 ## **🛠️ Remove all Letters from String**
-
+<pre>
+No dependencies
+</pre>
 
 
 ## **🛠️ Remove all Special Characters from String**
-
+<pre>
+No dependencies
+</pre>
 
 
 ## **🛠️ Remove all Whitespace from String**
+<pre>
+No dependencies
+</pre>
 
 
-
-**🛠️ Save Email as PDF**
+## **🛠️ Save Email as PDF**
 <pre>
 └── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
 </pre>
