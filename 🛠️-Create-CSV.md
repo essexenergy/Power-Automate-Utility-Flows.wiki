@@ -14,6 +14,14 @@ The default value is used if the data object does not contain a property with th
 
 ## Outputs
 
+**File *(dataUri)* -** dataUri for the resultant CSV file
+
+**Status Code *(int)* -** indicates the state of the flow on termination.
+
+0: success
+
+-1: Could not normalize data
+
 ## Sample
 ### Sample Inputs
 
