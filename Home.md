@@ -21,6 +21,7 @@ If you use this solution, please note that editing the flows anywhere will cause
 We use the following Connectors:
 - [OneDrive](https://learn.microsoft.com/en-us/connectors/onedriveforbusiness/)
 - [Excel](https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/)
+- [Desktop flows](https://learn.microsoft.com/en-us/connectors/uiflow/)
 - [RegEx Matching](https://learn.microsoft.com/en-us/connectors/regexmatchingip/)
 
 We use many expressions in the flows:
