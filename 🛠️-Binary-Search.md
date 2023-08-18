@@ -5,7 +5,7 @@ Searches for an item in a list. Returns the item if found and an empty string ot
 
 **List *([])* -** Array being searched. the items in the array can be of any type.
 
-**On Property *(string)* (optional)* -** If you are searching for a property value in an object in the array. Indicate the name of the property
+**On Property *(string)* *(optional)* -** If you are searching for a property value in an object in the array. Indicate the name of the property
 
 **Case Sensitive *(bool)* *(optional)* -** Indicates if the match is case sensitive or not
 
