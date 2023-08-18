@@ -70,6 +70,7 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 <pre>
 ├── 🔌 🛠️ Excel: PowerAutomate Admin Utility
 ├── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
+├── 🛠️ 🌳 ENVIRONMENT
 └── 🛠️ Get Prop Names
     └── 🔌 🛠️ Excel Script Connection
 </pre>
