@@ -17,6 +17,7 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 ## 🛠️ Process Email Content
 <pre>
 ├── 🛠️ Copy file as a PDF
+│   ├── 🛠️ 🌳 ENVIRONMENT
 │   └── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
 ├── 🛠️ Get Prop Names
 │   └── 🔌 🛠️ Excel Script Connection
@@ -26,6 +27,7 @@ This section defines the dependencies of each flow. The flow is bolded, and its 
 
 ## **🛠️ Copy file as a PDF**
 <pre>
+├── 🛠️ 🌳 ENVIRONMENT
 └── 🔌 🛠️ OneDrive: PowerAutomate Admin Utility
 </pre>
 
