@@ -31,8 +31,3 @@ Normalizes **Extracted Cheque Number**. Removes zero padding and isolates the nu
 
 **Status Code**
 `0`
-
-## Conception
-
-[Visio Flowchart](/Visio%20Flowcharts/Validate%20Cheque%20Number.vsdx)
-![Flowchart Image](./README_pics/Visio_Images/Concept_Validate_Cheque_Number.jpg)
