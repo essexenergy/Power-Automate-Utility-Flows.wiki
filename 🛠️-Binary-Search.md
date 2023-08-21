@@ -85,8 +85,3 @@ Searches for an item in a list. Returns the item if found and an empty string ot
 ## Dependencies
 
 **No dependencies.**
-
-## Conception
-
-[Visio Flowchart]()
-![Flowchart Image]()
