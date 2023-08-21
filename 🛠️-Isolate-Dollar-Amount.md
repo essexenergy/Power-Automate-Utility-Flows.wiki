@@ -36,8 +36,3 @@ Normalizes the input amount. Removes any non-numeric values and ensures the amou
 
 **Status Code**
 `0`
-
-## Conception
-
-[Visio Flowchart](/Visio%20Flowcharts/Isolate%20Dollar%20Amount.vsdx)
-![Flowchart Image](./README_pics/Visio_Images/Concept_Isolate_Dollar_Amount.jpg)
