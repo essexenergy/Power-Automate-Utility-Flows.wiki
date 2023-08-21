@@ -24,8 +24,3 @@ Removes all alphabetic characters from a string (both upper & lower case)
 ### Sample Outputs
 **String**
 `1234_REPLACE_5678`
-
-## Conception
-
-[Visio Flowchart](/Visio%20Flowcharts/Validate%20Vendor.vsdx)
-![Flowchart Image](./README_pics/Visio_Images/Concept_Remove_all_Letters_from_String.jpg)
