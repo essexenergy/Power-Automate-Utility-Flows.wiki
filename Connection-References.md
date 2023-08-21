@@ -11,8 +11,5 @@ Used to access files and folders in the connected Microsoft OneDrive account.
 ## 🔌 🛠️ Excel Script Connection
 Used to access Excel scripts. This connection is separate from *Excel: PowerAutomate Admin Utility* as the scripts may be in a separate Microsoft account.
 
-## 🔌 🛠️ Microsoft Dataverse Connection
-General connection to Dataverse. Unlike with file/account-based connectors, everyone working on a project should be able to access all necessary items in the Dataverse, so we use this connection across all solutions. 
-
 ## 🔌 🛠️ RegEx Matching (Independent Publisher)
 Power Automate does not natively support RegEx. As such, we use independent connectors to perform regular expression operations. This is a general connector used to access RegEx Matching actions. You only need one connection instance to access all actions so this connection can be used across all solutions. 
