@@ -50,8 +50,3 @@ data:application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;base64,UE
 **Columns** `[]`
 
 **Status**  `-4`
-
-## Conception
-
-[Visio Flowchart](/Visio%20Flowcharts/Get%20Excel%20Table%20Columns.vsdx)
-![Flowchart Image](./README_pics/Visio_Images/Concept_Get_Excel_Table_Columns.jpg)
