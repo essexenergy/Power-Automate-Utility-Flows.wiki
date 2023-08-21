@@ -47,6 +47,7 @@ Removes all special characters from a string. The following special characters a
 | ≠      | not equal to                  |
 | ≥      | greater than or equal to sign |
 | ≤      | less than or equal to sign    |
+| :      | Colon                         |
 
 ## Inputs
 
@@ -74,7 +75,3 @@ Removes all special characters from a string. The following special characters a
 **String**
 `String`
 
-## Conception
-
-[Visio Flowchart]()
-![Flowchart Image]()
