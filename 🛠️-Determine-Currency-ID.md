@@ -53,8 +53,3 @@ If the currency code cannot be determined, XXX is returned as the currency code.
 **🛠️ Remove all Whitespace from String**'
 
 **🛠️ Remove all Special Characters from String**
-
-## Conception
-
-[Visio Flowchart]()
-![Flowchart Image]()
