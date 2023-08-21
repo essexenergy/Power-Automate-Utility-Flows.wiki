@@ -36,7 +36,3 @@ Manipulates a date string into a new format.
 
 **Status Code**
 `0`
-
-## Conception
-[Flowchart](./Visio%20Flowcharts/Validate%20Date.vsdx)
-![Flowchart Image](./README_pics/Visio_Images/Concept_Validate_Date.jpg)
