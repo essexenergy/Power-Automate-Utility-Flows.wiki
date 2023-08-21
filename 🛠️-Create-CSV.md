@@ -89,8 +89,3 @@ data:text/plain;charset=utf-8;base64,bmFtZSxnZW5yZSxzZWNyZXRJZGVudGl0eQ0KTW9sZWN
 **🛠️ 🌳 ENVIRONMENT**
 
 **🛠️ Get Prop Names**
-
-## Conception
-
-[Visio Flowchart]()
-![Flowchart Image]()
