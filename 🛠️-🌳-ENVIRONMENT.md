@@ -22,8 +22,3 @@ Sets parameters that will be used across utility flows.
 
 ## Dependencies
 **No dependencies.**
-
-
-## Conception
-[Visio Flowchart]()
-![Flowchart Image]()
