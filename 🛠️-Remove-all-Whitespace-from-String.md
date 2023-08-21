@@ -31,8 +31,3 @@ Removes white string characters from a string. Removes:
 ## Dependencies
 
 **No dependencies.**
-
-## Conception
-
-[Visio Flowchart]()
-![Flowchart Image]()
